@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Monitor Voting System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🏫 Class Monitor Voting System</h1>
+
+  <div class="summary">
+    <h2>Total Votes: <span id="totalVotes">0</span></h2>
+    <h2>🏆 Current Leader: <span id="leader">No votes yet</span></h2>
+  </div>
+
+  <div class="voting-form">
+    <h3>Cast Your Vote</h3>
+    <input type="text" id="studentName" placeholder="Enter your name" />
+    <select id="candidateSelect">
+      <option value="">-- Select Candidate --</option>
+      <option value="manaswini">Manaswini</option>
+      <option value="swayamprava">Swayamprava</option>
+      <option value="rahul">Rahul</option>
+    </select>
+    <button onclick="castVote()">Vote</button>
+  </div>
+
+  <h2>🗳️ Voting Results</h2>
+  <div id="resultsContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

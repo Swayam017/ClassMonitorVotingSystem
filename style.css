@@ -1,0 +1,105 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d0eaff, #f8dfff);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  color: #3c1361;
+  margin-bottom: 10px;
+}
+
+.summary {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.voting-form {
+  background-color: #fff;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+input, select {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #6f42c1;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #563d7c;
+}
+
+#resultsContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.result-card {
+  background-color: white;
+  padding: 15px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.result-card h3 {
+  color: #3c1361;
+  margin-bottom: 8px;
+}
+
+.voters-list {
+  list-style-type: none;
+  padding: 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.voters-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  background-color: #f4f4f9;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.delete-btn:hover {
+  background: #d93636;
+}
