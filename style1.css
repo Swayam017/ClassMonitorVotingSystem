@@ -1,0 +1,157 @@
+/* General page styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d0eaff, #f8dfff);
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+
+/* Header */
+h1 {
+  color: #3c1361;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+/* Summary section */
+.summary {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  margin-bottom: 25px;
+}
+
+.summary h2 {
+  margin: 10px 0;
+  color: #4b0082;
+  font-weight: 600;
+}
+
+/* Section titles */
+h2 {
+  color: #3c1361;
+  margin-top: 30px;
+  font-size: 1.3em;
+}
+
+/* Input fields and select */
+input, select {
+  padding: 10px;
+  margin: 8px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 220px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #6f42c1;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #563d7c;
+}
+
+/* Candidate List styling */
+#candidateList {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px auto;
+  width: 50%;
+}
+
+#candidateList li {
+  background: #fff;
+  border-radius: 8px;
+  margin: 8px 0;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+#candidateList li:hover {
+  transform: scale(1.02);
+}
+
+/* Edit/Delete buttons beside candidates */
+#candidateList button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* Voting form styling */
+.voting-form {
+  background-color: #fff;
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin: 20px 0 30px;
+}
+
+/* Results section */
+#resultsContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Each candidate card in results */
+#resultsContainer li {
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  width: 260px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  list-style: none;
+}
+
+#resultsContainer li strong {
+  font-size: 1.1em;
+  color: #4b0082;
+}
+
+/* Student list under each candidate */
+#resultsContainer li div {
+  background-color: #f4f4f9;
+  padding: 6px 8px;
+  margin: 4px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Delete button for each vote */
+#resultsContainer li div button {
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 3px 8px;
+  transition: 0.2s;
+}
+
+#resultsContainer li div button:hover {
+  background-color: #d93636;
+}
